@@ -1,0 +1,144 @@
+
+/* General page styling */
+body {
+    background-color: lightgray;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 30px;
+}
+
+/* Main content container */
+.container {
+    background-color: white;
+    padding: 25px;
+    max-width: 1000px;
+    margin: auto;
+    border-radius: 8px;
+}
+
+/* Page heading */
+h1 {
+    text-align: center;
+    color: blue;
+    text-decoration: underline;
+    margin-bottom: 25px;
+}
+
+/* Search form using Flexbox */
+.search-form {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.search-form input,
+.search-form select {
+    padding: 10px;
+}
+
+/* Buttons */
+button {
+    background-color: blue;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+button:hover {
+    background-color: darkblue;
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
+    border: 2px;
+}
+
+th, td {
+    border: 1px solid gray;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: lightblue;
+    text-shadow: 2px 2px 10px black;
+}
+
+/* Links */
+a {
+    color: blue;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Pagination using Flexbox */
+.pagination {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.pagination .active {
+    background-color: blue;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 4px;
+}
+
+/* Add and Edit forms using Grid */
+.form-grid {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 15px;
+    max-width: 600px;
+    margin: auto;
+}
+
+.form-grid input,
+.form-grid select {
+    padding: 10px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.form-grid button {
+    grid-column: 2;
+    width: fit-content;
+}
+
+/* Form error messages */
+.error {
+    color: red;
+    text-align: center;
+}
+/*
+/* Responsive layout */
+@media (max-width: 600px) {
+    .search-form {
+        flex-wrap: wrap;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-grid button {
+        grid-column: 1;
+    }
+
+    table {
+        font-size: 12px;
+    }
+}
